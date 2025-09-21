@@ -1,0 +1,219 @@
+.hidden {
+  display: none;
+}
+
+:root {
+  --primary-color: #6a11cb;
+  --secondary-color: #2575fc;
+  --accent-color: #ff9800;
+  --accent-hover-color: #e68900;
+  --text-color-light: #fff;
+  --text-color-dark: #333;
+  --card-background: #fff;
+
+  --fluid-h1: clamp(2rem, 5vw + 1rem, 3.5rem);
+  --fluid-h2: clamp(1.5rem, 4vw + 0.5rem, 2.5rem);
+  --fluid-p: clamp(1rem, 2vw + 0.5rem, 1.4rem);
+  --section-padding: clamp(2rem, 5vw, 4rem);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+  min-height: 100vh;
+  color: var(--text-color-light);
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.hero h1 {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero p {
+  font-size: var(--fluid-p);
+  margin-bottom: 2rem;
+}
+
+.countdown-unit {
+  display: inline-block;
+  margin: 0 1rem;
+  text-align: center;
+}
+
+.countdown-unit strong {
+  display: block;
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.cta {
+  background-color: var(--accent-color);
+  color: var(--text-color-light);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta:hover {
+  background-color: var(--accent-hover-color);
+  transform: translateY(-3px);
+}
+
+main {
+  flex: 1;
+  padding: var(--section-padding);
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.info-card {
+  background: var(--card-background);
+  color: var(--text-color-dark);
+  padding: var(--section-padding);
+  border-radius: 30px;
+  margin: 2rem auto;
+  max-width: 800px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.info-card h2 {
+  font-size: var(--fluid-h2);
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-card li {
+  margin-bottom: 0.5rem;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.social-links li {
+  list-style: none;
+}
+
+.social-links a {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  transition: transform 0.3s ease, color 0.3s ease;
+  display: inline-block;
+}
+
+.social-links a:hover {
+  color: var(--primary-color);
+  transform: translateY(-5px) scale(1.1);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.particle,
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+#popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background-color: var(--card-background);
+  color: var(--text-color-dark);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: relative;
+  max-width: 400px;
+  width: 90%;
+}
+
+.popup-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 2rem;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: var(--primary-color);
+}

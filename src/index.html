@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contagem Regressiva para Meu Aniversário!</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <h1 class="hidden">Feliz Aniversário!</h1>
+    <p>Contagem regressiva para <strong>02 de Agosto de 2026</strong></p>
+    <div id="countdown">
+    </div>
+    <button class="cta hidden" id="celebrateBtn">Comemorar 🎉</button>
+  </header>
+
+  <main class="hidden">
+    <section id="event-details" class="info-card">
+      <h2>Detalhes do Evento</h2>
+      <ul>
+        <li><strong>Data:</strong> 02/08/2026</li>
+        <li><strong>Horário:</strong> 18:00 às 22:00</li>
+        <li><strong>Local:</strong> O link será enviado aos confirmados</li>
+        <li><strong>Atividades:</strong> Muitos jogos, música e surpresas especiais!</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="info-card">
+      <h2>Destaques da Festa</h2>
+      <div class="gallery-container">
+        <img src="https://placehold.co/200x150" alt="Foto de uma festa anterior">
+        <img src="https://placehold.co/200x150" alt="Amigos se divertindo em outra celebração">
+      </div>
+    </section>
+
+    <section id="contact" class="info-card">
+      <h2>Conecte-se Comigo</h2>
+      <ul class="social-links">
+        <li>
+          <a href="https://www.instagram.com" target="_blank" title="Visite meu Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com" target="_blank" title="Acesse meu Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:contato@evento.com" title="Envie um e-mail">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="hidden">
+    <p>&copy; 2026 Um Evento Muito Especial. Todos os direitos reservados.</p>
+  </footer>
+
+  <div id="popup-overlay" class="hidden">
+    <div class="popup-content">
+      <span id="close-popup" class="close-btn">&times;</span>
+      <p>Estou te esperando, vamos comemorar juntos!</p>
+    </div>
+  </div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+
+</html>
